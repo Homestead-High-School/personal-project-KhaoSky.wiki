@@ -1,6 +1,5 @@
 Welcome to Kai's Personal Interest Project!
 
-## Table Of Contents
 |Day|Summary|
 |-----|--------|
 | Day 1 | Learning about BufferedImage in Java and how ASCII is implemented using pixel data |
